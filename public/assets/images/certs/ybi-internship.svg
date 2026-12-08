@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <defs>
+    <radialGradient id="bg-ml" cx="52%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#111C1B"/>
+      <stop offset="56%" stop-color="#090B0E"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="ml-boundary" x1="65" y1="220" x2="575" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4545"/>
+      <stop offset="50%" stop-color="#FFD447"/>
+      <stop offset="100%" stop-color="#39D98A"/>
+    </linearGradient>
+    <linearGradient id="ml-ribbon" x1="65" y1="80" x2="575" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39D98A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF4545" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="280" fill="url(#bg-ml)"/>
+  <!-- ML Decision Boundary Surface & Margin -->
+  <path d="M55 218 C165 210 215 168 315 136 C415 104 475 72 585 52 L585 96 C475 116 415 148 315 180 C215 212 165 245 55 252 Z" fill="url(#ml-ribbon)"/>
+  <path d="M55 235 C165 227 215 186 315 156 C415 126 475 94 585 74" stroke="url(#ml-boundary)" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Upper Class Cluster Nodes (Green/Blue) -->
+  <g fill="#39D98A">
+    <circle cx="145" cy="112" r="5"/><circle cx="188" cy="84" r="4"/><circle cx="232" cy="118" r="5.5"/><circle cx="272" cy="76" r="4.5"/><circle cx="168" cy="144" r="3.5"/>
+  </g>
+  <circle cx="210" cy="96" r="18" stroke="#39D98A" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <!-- Lower Class Cluster Nodes (Crimson/Gold) -->
+  <g fill="#FF4545">
+    <circle cx="408" cy="186" r="5.5"/><circle cx="448" cy="214" r="4.5"/><circle cx="492" cy="176" r="5"/><circle cx="524" cy="204" r="4"/><circle cx="364" cy="208" r="3.5"/>
+  </g>
+  <circle cx="448" cy="192" r="20" stroke="#FF4545" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <!-- Predictive vector markers along boundary -->
+  <circle cx="315" cy="156" r="5" fill="#FFD447"/>
+  <circle cx="315" cy="156" r="11" stroke="#FFD447" stroke-opacity="0.4" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <defs>
+    <radialGradient id="bg-java" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#221210"/>
+      <stop offset="55%" stop-color="#0B0909"/>
+      <stop offset="100%" stop-color="#060607"/>
+    </radialGradient>
+    <linearGradient id="java-warm" x1="220" y1="60" x2="420" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD447"/>
+      <stop offset="55%" stop-color="#FF4545"/>
+      <stop offset="100%" stop-color="#9E1B24"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="280" fill="url(#bg-java)"/>
+  <!-- Subtle background bracket geometry -->
+  <path d="M168 78 L138 78 L138 128 L120 140 L138 152 L138 202 L168 202" stroke="#FFD447" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M472 78 L502 78 L502 128 L520 140 L502 152 L502 202 L472 202" stroke="#FF4545" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Abstract Java cup & steam geometry (no text/logo reproduction) -->
+  <path d="M294 56 C282 72 308 84 294 102" stroke="#FFD447" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M326 48 C312 68 340 82 324 104" stroke="#FF4545" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path d="M356 60 C346 74 366 86 354 102" stroke="#FFD447" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <!-- Cup Vessel -->
+  <path d="M248 118 H384 V162 C384 192 356 212 316 212 C276 212 248 192 248 162 Z" fill="#121011" stroke="url(#java-warm)" stroke-width="2.2"/>
+  <path d="M384 130 H402 C414 130 422 138 422 150 C422 162 414 170 402 170 H384" stroke="#FF4545" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Saucer rings -->
+  <ellipse cx="316" cy="226" rx="92" ry="10" stroke="#FFD447" stroke-opacity="0.45" stroke-width="1.6"/>
+  <ellipse cx="316" cy="233" rx="124" ry="13" stroke="#FF4545" stroke-opacity="0.2" stroke-width="1.2"/>
+  <!-- Code module dots -->
+  <rect x="274" y="146" width="84" height="4" rx="2" fill="#FFD447" fill-opacity="0.55"/>
+  <rect x="288" y="162" width="56" height="4" rx="2" fill="#FF4545" fill-opacity="0.5"/>
+</svg>

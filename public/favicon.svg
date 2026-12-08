@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#050505"/>
+  <rect x="2" y="2" width="60" height="60" stroke="#262626" stroke-width="2"/>
+  <rect x="6" y="6" width="4" height="4" fill="#FF4545"/>
+  <rect x="54" y="6" width="4" height="4" fill="#FFD447"/>
+  <rect x="6" y="54" width="4" height="4" fill="#39D98A"/>
+  <rect x="54" y="54" width="4" height="4" fill="#438DFF"/>
+  <text x="32" y="40" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="24" letter-spacing="-1" fill="#F5F5F7">SD<tspan fill="#438DFF">.</tspan></text>
+</svg>

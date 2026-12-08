@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <defs>
+    <radialGradient id="bg-web" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#0D1E1A"/>
+      <stop offset="56%" stop-color="#090B0E"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="web-bar" x1="115" y1="54" x2="525" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39D98A"/>
+      <stop offset="100%" stop-color="#438DFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="280" fill="url(#bg-web)"/>
+  <!-- Layered responsive UI browser & wireframe planes -->
+  <rect x="118" y="42" width="356" height="196" rx="8" fill="#0B0E13" stroke="#39D98A" stroke-opacity="0.38" stroke-width="1.5"/>
+  <path d="M118 72 H474" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="138" cy="57" r="3.5" fill="#FF4545" fill-opacity="0.8"/>
+  <circle cx="152" cy="57" r="3.5" fill="#FFD447" fill-opacity="0.8"/>
+  <circle cx="166" cy="57" r="3.5" fill="#39D98A" fill-opacity="0.8"/>
+  <!-- Flexbox & CSS Grid structure cards -->
+  <rect x="142" y="92" width="144" height="58" rx="4" fill="#101720" stroke="#438DFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="302" y="92" width="148" height="24" rx="3" fill="#101A17" stroke="#39D98A" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="302" y="126" width="148" height="24" rx="3" fill="#101720" stroke="#438DFF" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="142" y="166" width="96" height="48" rx="4" fill="#0E151B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+  <rect x="252" y="166" width="96" height="48" rx="4" fill="#0E151B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+  <rect x="362" y="166" width="88" height="48" rx="4" fill="#101C18" stroke="#39D98A" stroke-opacity="0.48" stroke-width="1.3"/>
+  <!-- Floating front code/design accent card -->
+  <rect x="424" y="88" width="114" height="128" rx="6" fill="#0D1117" stroke="url(#web-bar)" stroke-width="1.8"/>
+  <path d="M460 132 L444 148 L460 164 M502 132 L518 148 L502 164 M488 124 L474 172" stroke="#39D98A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

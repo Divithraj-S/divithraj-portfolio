@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <defs>
+    <radialGradient id="bg-ds" cx="55%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="58%" stop-color="#0A0B0F"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </radialGradient>
+    <linearGradient id="curve-gold" x1="60" y1="220" x2="580" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#438DFF"/>
+      <stop offset="50%" stop-color="#FFD447"/>
+      <stop offset="100%" stop-color="#39D98A"/>
+    </linearGradient>
+    <linearGradient id="area-ds" x1="0" y1="75" x2="0" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD447" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#438DFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="280" fill="url(#bg-ds)"/>
+  <!-- Engineering coordinate grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <path d="M40 60H600M40 110H600M40 160H600M40 210H600M120 30V250M240 30V250M360 30V250M480 30V250"/>
+  </g>
+  <!-- Statistical distribution & trend mesh -->
+  <path d="M50 225 C140 220 185 110 275 110 C355 110 385 185 455 140 C515 102 555 68 595 58 L595 245 L50 245 Z" fill="url(#area-ds)"/>
+  <path d="M50 225 C140 220 185 110 275 110 C355 110 385 185 455 140 C515 102 555 68 595 58" stroke="url(#curve-gold)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M50 200 C165 180 230 165 320 142 C415 118 495 128 595 85" stroke="#438DFF" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <!-- Clustered scatter nodes -->
+  <g fill="#438DFF" fill-opacity="0.85">
+    <circle cx="145" cy="182" r="4"/><circle cx="182" cy="148" r="3"/><circle cx="220" cy="128" r="5"/><circle cx="275" cy="110" r="6"/>
+  </g>
+  <g fill="#FFD447">
+    <circle cx="332" cy="125" r="4"/><circle cx="385" cy="158" r="3.5"/><circle cx="455" cy="140" r="5.5"/><circle cx="525" cy="96" r="4"/>
+  </g>
+  <circle cx="595" cy="58" r="5.5" fill="#39D98A"/>
+  <!-- Outer subtle highlight ring on peak node -->
+  <circle cx="275" cy="110" r="14" stroke="#FFD447" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="455" cy="140" r="12" stroke="#438DFF" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>
