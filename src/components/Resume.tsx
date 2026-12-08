@@ -12,6 +12,7 @@ import {
 import { CERTIFICATES } from '../data/certificates';
 import {
   ACHIEVEMENTS_LIST,
+  CONTACT_CONTENT,
   EDUCATION_TIMELINE,
   INTERNSHIP,
   LANGUAGES_LIST,
@@ -95,29 +96,39 @@ export function Resume() {
 
                 {/* Biography & Developer Identity */}
                 <div className="min-w-0">
-                  <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
-                    <div>
-                      <h3 className="font-['Space_Grotesk'] text-2xl font-bold tracking-tight text-[#F5F5F7] sm:text-3xl">
-                        Divithraj S
-                      </h3>
-                      <p className="mt-1 font-['Space_Grotesk'] text-base font-medium text-[#39D98A]">
-                        Aspiring Software Developer
-                      </p>
-                    </div>
+                  <div>
+                    <h3 className="font-['Space_Grotesk'] text-2xl font-bold tracking-tight text-[#F5F5F7] sm:text-3xl">
+                      Divithraj S
+                    </h3>
+                    <p className="mt-1 font-['Space_Grotesk'] text-base font-medium text-[#39D98A]">
+                      Aspiring Software Developer
+                    </p>
+                  </div>
 
-                    <div className="flex flex-wrap gap-x-4 gap-y-1.5 font-mono-tech text-xs text-[#9CA3AF]">
+                  <div className="mt-3 flex flex-col gap-1.5 font-mono-tech text-xs text-[#9CA3AF]">
+                    <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5">
                       <span className="inline-flex items-center gap-1.5">
-                        <MapPin className="h-3.5 w-3.5 text-[#FFD447]" />
-                        Chennai, India
+                        <MapPin className="h-3.5 w-3.5 shrink-0 text-[#FFD447]" />
+                        <span>
+                          <span className="text-[#71717A]">Current Location:</span>{' '}
+                          {CONTACT_CONTENT.currentLocation}
+                        </span>
                       </span>
-                      <a
-                        href={SOCIAL_LINKS.mailto}
-                        className="inline-flex items-center gap-1.5 transition-colors hover:text-[#F5F5F7]"
-                      >
-                        <Mail className="h-3.5 w-3.5 text-[#FF4545]" />
-                        {SOCIAL_LINKS.email}
-                      </a>
+                      <span className="inline-flex items-center gap-1.5">
+                        <MapPin className="h-3.5 w-3.5 shrink-0 text-[#39D98A]" />
+                        <span>
+                          <span className="text-[#71717A]">Native Place:</span>{' '}
+                          {CONTACT_CONTENT.nativePlace}
+                        </span>
+                      </span>
                     </div>
+                    <a
+                      href={SOCIAL_LINKS.mailto}
+                      className="inline-flex w-fit items-center gap-1.5 transition-colors hover:text-[#F5F5F7]"
+                    >
+                      <Mail className="h-3.5 w-3.5 text-[#FF4545]" />
+                      {SOCIAL_LINKS.email}
+                    </a>
                   </div>
 
                   <div className="mt-3.5 flex flex-wrap gap-5 font-mono-tech text-xs">

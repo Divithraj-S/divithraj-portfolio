@@ -100,18 +100,15 @@ export function Hero() {
           initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: CINEMATIC_EASE }}
-          className="flex items-center justify-between gap-3 border-b border-white/[0.08] pb-3 font-mono-tech text-[10.5px] tracking-[0.18em] text-[#9CA3AF] uppercase lg:text-[11px] lg:tracking-[0.2em]"
+          className="flex items-center justify-end gap-3.5 border-b border-white/[0.08] pb-3 font-mono-tech text-[10.5px] tracking-[0.18em] text-[#9CA3AF] uppercase lg:text-[11px] lg:tracking-[0.2em]"
         >
-          <span>CHENNAI, INDIA</span>
-          <div className="flex items-center gap-3.5">
-            <span className="text-[#FFD447]">B.TECH IT · 2027</span>
-            <span className="hidden items-center gap-1.5 sm:flex" aria-hidden="true">
-              <span className="h-1.5 w-1.5 bg-[#FF4545]" />
-              <span className="h-1.5 w-1.5 bg-[#39D98A]" />
-              <span className="h-1.5 w-1.5 bg-[#438DFF]" />
-              <span className="h-1.5 w-1.5 bg-[#FFD447]" />
-            </span>
-          </div>
+          <span className="text-[#FFD447]">B.TECH IT · 2027</span>
+          <span className="hidden items-center gap-1.5 sm:flex" aria-hidden="true">
+            <span className="h-1.5 w-1.5 bg-[#FF4545]" />
+            <span className="h-1.5 w-1.5 bg-[#39D98A]" />
+            <span className="h-1.5 w-1.5 bg-[#438DFF]" />
+            <span className="h-1.5 w-1.5 bg-[#FFD447]" />
+          </span>
         </motion.div>
 
         {/* Foreground Introduction (Anchored below portrait face line, left-aligned on desktop & balanced on mobile) */}

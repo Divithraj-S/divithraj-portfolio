@@ -226,15 +226,25 @@ export function Contact() {
                   <ArrowUpRight className="h-4 w-4 shrink-0 text-[#71717A] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#39D98A]" />
                 </a>
 
-                <div className="flex items-center gap-3.5 py-4">
-                  <MapPin className="h-4 w-4 shrink-0 text-[#FFD447]" />
-                  <div>
-                    <p className="font-mono-tech text-[10px] tracking-wider text-[#9CA3AF] uppercase">
-                      Location
-                    </p>
-                    <p className="text-sm font-semibold text-[#F5F5F7]">
-                      {CONTACT_CONTENT.location}
-                    </p>
+                <div className="flex items-start gap-3.5 py-4">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FFD447]" />
+                  <div className="space-y-2">
+                    <div>
+                      <p className="font-mono-tech text-[10px] tracking-wider text-[#9CA3AF] uppercase">
+                        Current Location
+                      </p>
+                      <p className="text-sm font-semibold text-[#F5F5F7]">
+                        {CONTACT_CONTENT.currentLocation}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="font-mono-tech text-[10px] tracking-wider text-[#9CA3AF] uppercase">
+                        Native Place
+                      </p>
+                      <p className="text-sm font-semibold text-[#D1D5DB]">
+                        {CONTACT_CONTENT.nativePlace}
+                      </p>
+                    </div>
                   </div>
                 </div>
                 </div>

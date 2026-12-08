@@ -104,7 +104,10 @@ export function About() {
                   <div
                     key={item.label}
                     className={`border-white/[0.08] py-3.5 sm:border-b sm:pr-6 ${
-                      item.label === 'Career Interest' ? 'sm:col-span-2' : ''
+                      ABOUT_CONTENT.personalInfo.length % 2 === 1 &&
+                      item.label === 'Career Interest'
+                        ? 'sm:col-span-2'
+                        : ''
                     }`}
                   >
                     <dt

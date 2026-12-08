@@ -113,7 +113,8 @@ export const ABOUT_CONTENT = {
     'I am an aspiring Software Developer pursuing a Bachelor of Technology in Information Technology at Panimalar Engineering College. I have a strong interest in Full Stack Development, Machine Learning, and Database Management. Through academic and personal projects, I have developed practical experience in building software applications and exploring intelligent solutions. I enjoy learning emerging technologies and continuously improving my technical skills to create efficient, scalable, and user-focused applications.',
   personalInfo: [
     { label: 'Name', value: 'Divithraj S', iconName: 'user' },
-    { label: 'Location', value: 'Chennai, India', iconName: 'map-pin' },
+    { label: 'Current Location', value: 'Chennai, Tamil Nadu, India', iconName: 'map-pin' },
+    { label: 'Native Place', value: 'Perambalur, Tamil Nadu, India', iconName: 'map-pin' },
     { label: 'Degree', value: 'B.Tech Information Technology', iconName: 'graduation-cap' },
     { label: 'Institution', value: 'Panimalar Engineering College', iconName: 'building' },
     { label: 'Graduation', value: '2027', iconName: 'calendar' },
@@ -279,7 +280,8 @@ export const CONTACT_CONTENT = {
   heading: "LET'S BUILD SOMETHING GREAT TOGETHER.",
   description:
     "Have an opportunity, collaboration, or interesting project in mind? Let's connect.",
-  location: 'Chennai, India',
+  currentLocation: 'Chennai, Tamil Nadu, India',
+  nativePlace: 'Perambalur, Tamil Nadu, India',
 };
 
 export const FOOTER_CONTENT = {
